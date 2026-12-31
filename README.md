@@ -2,6 +2,8 @@
 
 A responsive, minimalist company website for Sehlahla Technologies.
 
+Website maintained by Sehlahla Technologies.
+
 ## Files
 - `index.html` — page structure and content
 - `styles.css` — responsive styling
