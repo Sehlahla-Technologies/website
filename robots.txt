@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sehlahlatechnologies.dpdns.org/sitemap.xml
