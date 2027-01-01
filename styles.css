@@ -30,8 +30,8 @@ h2{font-size:clamp(30px,4vw,43px);line-height:1.15;letter-spacing:-1.8px;margin:
 .products{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
 .product{border:1px solid var(--line);border-radius:12px;padding:28px;min-height:270px;display:flex;flex-direction:column;transition:border-color .2s,transform .2s}
 .product:hover{border-color:#c9bdfd;transform:translateY(-3px)}
-.product-top{display:flex;align-items:center;justify-content:space-between}
-.product-mark{width:42px;height:42px;border-radius:10px;background:var(--soft);display:grid;place-items:center;color:var(--accent);font-weight:800;font-size:18px}
+.product-top{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.product-mark{display:block;width:56px;height:56px;flex:0 0 56px;object-fit:contain}
 .product-type{font-size:11px;color:var(--muted);letter-spacing:.7px;text-transform:uppercase}
 h3{font-size:24px;letter-spacing:-.8px;margin:24px 0 8px}
 .product p{margin:0;color:var(--muted);font-size:14px;max-width:390px}
