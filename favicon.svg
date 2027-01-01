@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="400"
+   height="400"
+   viewBox="0 0 400 400"
+   role="img"
+   aria-label="Sehlahla Technologies"
+   version="1.1"
+   id="svg6"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs3">
+    <linearGradient
+       id="ribbon-gradient"
+       gradientUnits="userSpaceOnUse"
+       x1="20"
+       y1="75"
+       x2="292"
+       y2="260">
+      <stop
+         stop-color="#009DFF"
+         id="stop1" />
+      <stop
+         offset=".45"
+         stop-color="#284BFF"
+         id="stop2" />
+      <stop
+         offset="1"
+         stop-color="#6200FF"
+         id="stop3" />
+    </linearGradient>
+    <mask
+       id="fold-cutouts"
+       maskUnits="userSpaceOnUse"
+       x="-20"
+       y="-20"
+       width="350"
+       height="375">
+      <rect
+         x="-20"
+         y="-20"
+         width="350"
+         height="375"
+         fill="#fff"
+         id="rect3" />
+      <path
+         d="M 84 65 L 226 147 M 82 190 L 229 275"
+         stroke="#000"
+         stroke-width="7"
+         stroke-linecap="round"
+         id="path3" />
+    </mask>
+  </defs>
+  <g
+     transform="translate(45 29) scale(1)"
+     id="g6">
+    <path
+       fill="url(#ribbon-gradient)"
+       d="M 85 51 L 20 89 Q 4 98 4 116 Q 4 134 20 143 L 227 263 Q 240 271 232 285 L 229 290 L 293 253 Q 309 244 309 226 Q 309 208 293 199 L 87 80 Q 73 72 85 51 Z"
+       id="path4" />
+    <path
+       fill="#155CFF"
+       d="M 85 51 L 151 13 Q 159 8 168 13 L 300 89 Q 309 94 309 101 Q 309 108 300 113 L 243 146 Q 235 151 226 146 L 88 66 Q 79 61 85 51 Z"
+       id="path5" />
+    <path
+       fill="#6200D9"
+       d="M 8 225 L 66 192 Q 74 187 83 192 L 221 272 Q 234 279 229 290 L 162 329 Q 154 334 145 329 L 9 250 Q 0 245 0 238 Q 0 230 8 225 Z"
+       id="path6" />
+  </g>
+</svg>
