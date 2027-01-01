@@ -7,8 +7,8 @@ a{color:inherit;text-decoration:none}
 header{height:82px;border-bottom:1px solid var(--line);display:flex;align-items:center}
 nav{display:flex;align-items:center;justify-content:space-between;gap:24px}
 .brand{display:flex;align-items:center;flex:none;width:190px;max-width:55%}
-.brand img,.footer-brand img{display:block;width:100%;height:auto}
-.brand:focus-visible,.footer-brand:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+.brand img{display:block;width:100%;height:auto}
+.brand:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
 .navlinks{display:flex;align-items:center;gap:30px;color:#555;font-size:13px}
 .navlinks a:hover,.textlink:hover{color:var(--accent)}
 .nav-cta{padding:10px 16px;border:1px solid var(--line);border-radius:7px;color:var(--ink)!important}
@@ -44,6 +44,6 @@ h3{font-size:24px;letter-spacing:-.8px;margin:24px 0 8px}
 .future{background:var(--soft);border:1px solid #eeeaf9;border-radius:12px;padding:34px;display:flex;align-items:center;justify-content:space-between;gap:24px}
 .future h2{font-size:27px;margin:7px 0}.future p{color:var(--muted);font-size:14px;margin:0}
 footer{border-top:1px solid var(--line);padding:27px 0;color:var(--muted);font-size:12px}
-.foot{display:flex;align-items:center;justify-content:space-between;gap:20px}.footer-brand{display:block;width:162px;max-width:100%;margin:0 0 5px}.footlinks{display:flex;gap:20px}
+.foot{display:flex;align-items:center;justify-content:space-between;gap:20px}.footlinks{display:flex;gap:20px}
 @media(max-width:700px){.wrap{width:min(100% - 36px,var(--max))}header{height:70px}nav{gap:12px}.brand{width:155px}.navlinks{gap:14px}.navlinks a:not(.nav-cta){display:none}.hero{padding:82px 0 76px}h1{letter-spacing:-3px}.hero-copy{font-size:16px}.section{padding:64px 0}.section-head,.about-grid{display:block}.section-intro{margin-top:16px}.products{grid-template-columns:1fr}.product{min-height:240px}.about-copy{margin:18px 0 30px}.future{display:block}.future .button{margin-top:22px}.foot{align-items:flex-start;flex-direction:column}.footlinks{flex-wrap:wrap}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
