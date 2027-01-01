@@ -1,15 +1,23 @@
 # Sehlahla Technologies Website
 
-A responsive, minimalist company website for Sehlahla Technologies.
+Official website of **Sehlahla Technologies**, an independent technology company creating and operating digital products and applications.
 
-Website maintained by Sehlahla Technologies.
+[Visit the official Sehlahla Technologies website](https://sehlahlatechnologies.dpdns.org/)
+
+## Products
+
+- [HustleHub](https://hustlehubapp.co.za/) — a student-focused marketplace in South Africa.
+- [ZipToApp](https://ziptoapp.sehlahlaapps.workers.dev/) (formerly AppForge) — a browser-based website-to-mobile app project builder.
 
 ## Files
-- `index.html` — page structure and content
-- `styles.css` — responsive styling
 
-## Preview locally
-Open `index.html` in a browser.
+- `index.html` — website structure, content and search metadata.
+- `styles.css` — responsive design.
+- `robots.txt` — crawler access and sitemap reference.
+- `sitemap.xml` — canonical website URL.
 
-## Deploy
-Upload these files to the `Sehlahla-Technologies/website` GitHub repository, then connect that repository to Cloudflare Pages.
+## Deployment
+
+The production website is connected to Cloudflare's Git integration. Changes to the `main` branch trigger the production build.
+
+Website maintained by Sehlahla Technologies.
